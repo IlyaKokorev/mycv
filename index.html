@@ -1,296 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="ru">
 <head>
-    <title>Илья Кокорев - резюме</title>
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href='https://fonts.googleapis.com/css?family=Roboto:400,500,400italic,300italic,300,500italic,700,700italic,900,900italic' rel='stylesheet' type='text/css'>
-    <!-- Global CSS -->
-    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
-    <!-- Plugins CSS -->
-    <link rel="stylesheet" href="assets/plugins/font-awesome/css/font-awesome.css">
-
-    <!-- Theme CSS -->
-    <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Илья Кокорев — senior Ruby on Rails разработчик">
+  <meta name="theme-color" content="#f6f5f2">
+  <title>Илья Кокорев — Ruby on Rails developer</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>.project-featured{background:#e3efb8;color:var(--ink)}.project-featured>p:not(.project-tech){color:#314137}.project-featured .project-number,.project-featured .project-tech{color:#4e695c}@media (min-width:701px){.project-featured{grid-column:1 / -1}}</style>
 </head>
-
 <body>
-    <div class="wrapper">
-        <div class="sidebar-wrapper">
-            <div class="profile-container">
-                <style>
-                    .profile-container .profile {
-                        max-width: 100%;
-                        height: auto;
-                        display: block;
-                        object-fit: cover;
-                    }
-                </style>
-                <img class="profile" src="assets/images/my.png" width="180" height="200" />
-                <h1 class="name">Илья Кокорев</h1>
-                <h3 class="tagline">Ruby/RoR Developer</h3>
-            </div><!--//profile-container-->
+  <main class="page-shell">
+    <header class="hero" id="top">
+      <nav class="nav" aria-label="Основная навигация"><a class="wordmark" href="#top">IK.</a><div class="nav-links"><a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#contacts">Контакты</a></div></nav>
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Senior backend developer · Санкт-Петербург</p>
+          <h1>Илья<br>Кокорев</h1>
+          <p class="lead">Проектирую и развиваю Ruby on Rails-продукты: от сложной бизнес-логики и API до надёжных фоновых процессов.</p>
+          <div class="hero-actions"><a class="button button-primary" href="mailto:kockorev.ilya@gmail.com">Написать мне <span>↗</span></a><a class="button button-quiet" href="#experience">Смотреть опыт <span>↓</span></a></div>
+        </div>
+        <div class="portrait-wrap"><div class="portrait-shape"></div><img src="assets/images/my.png" alt="Илья Кокорев" class="portrait"><p class="portrait-note">5+ лет<br>в разработке</p></div>
+      </div>
+      <dl class="quick-facts"><div><dt>Стек</dt><dd>Ruby · Rails · PostgreSQL</dd></div><div><dt>Формат</dt><dd>Удалённо</dd></div><div><dt>Фокус</dt><dd>Backend · API · процессы</dd></div></dl>
+    </header>
 
-            <div class="contact-container container-block">
-                <ul class="list-unstyled contact-list">
-                    <li class="email"><i class="fa fa-envelope"></i><a href="mailto: kockorev.ilya@gmail.com">kockorev.ilya@gmail.com</a></li>
-                    <li class="telegram"><i class="fa fa-paper-plane"></i><a href="https://t.me/Ilyakokorev" target="_blank">@iskokorev</a></li>
-                    <li class="github"><i class="fa fa-github"></i><a href="https://github.com/IlyaKokorev" target="_blank">github.com/IlyKokorev</a></li>
-                </ul>
-            </div><!--//contact-container-->
+    <section class="intro section-grid" aria-labelledby="about-title"><p class="section-label">01 / обо мне</p><div><h2 id="about-title">Делаю сложные системы понятными и устойчивыми</h2><p class="large-copy">Работал с enterprise-продуктами, внутренними платформами и highload-интеграциями. Люблю разбираться в доменной области, автоматизировать рутину и оставлять после себя код, с которым удобно работать команде.</p></div></section>
+    <section class="skills-band" aria-label="Технологии"><p>Ruby on Rails</p><span>·</span><p>PostgreSQL</p><span>·</span><p>Sidekiq</p><span>·</span><p>Redis</p><span>·</span><p>RabbitMQ</p><span>·</span><p>RSpec</p></section>
 
-<!--            <div class="interests-container container-block">-->
-<!--                <h2 class="container-block-title">Pet Projects</h2>-->
-<!--                <ul class="list-unstyled interests-list">-->
-<!--                    <li><a href="http://neverends.space">Neverends Space</a></li>-->
-<!--                </ul>-->
-<!--            </div>&lt;!&ndash;//interests&ndash;&gt;-->
+    <section class="experience section-grid" id="experience" aria-labelledby="experience-title">
+      <p class="section-label">02 / опыт</p><div><div class="section-heading"><h2 id="experience-title">Где работал</h2><p>Выборка из последнего опыта</p></div>
+      <article class="job current"><div class="job-date">2023 — сейчас</div><div class="job-main"><div class="job-title"><h3>Skillaz</h3><p>Senior Ruby on Rails developer</p></div><p class="job-description">Развиваю backend LMS-платформы: новая функциональность, бизнес-логика, производительность и качество инженерных процессов.</p><ul class="tags"><li>Trailblazer</li><li>Grape</li><li>Sidekiq</li><li>AI workflows</li></ul><details class="job-details"><summary>Что делаю</summary><ul><li>проектирую новую функциональность и бизнес-логику</li><li>оптимизирую SQL-запросы, фоновые задачи и тесты</li><li>делаю код-ревью, участвую в релизах и технических обсуждениях</li><li>замещаю team lead, участвую в найме и внедряю AI-инструменты в разработку</li></ul></details></div></article>
+      <article class="job"><div class="job-date">2023</div><div class="job-main"><div class="job-title"><h3>Рокет Ворк</h3><p>Ruby on Rails developer</p></div><p class="job-description">Разрабатывал и поддерживал backend-функциональность платформы, оптимизировал SQL-запросы и бизнес-логику.</p><ul class="tags"><li>Rails</li><li>PostgreSQL</li><li>Redis</li></ul><details class="job-details"><summary>Что делал</summary><ul><li>разрабатывал и поддерживал backend-функциональность продукта на Ruby on Rails</li><li>дорабатывал существующую бизнес-логику и интеграции</li><li>оптимизировал отдельные участки кодовой базы и SQL-запросы</li><li>работал с PostgreSQL, Redis и background jobs</li></ul></details></div></article>
+      <article class="job"><div class="job-date">2022 — 2023</div><div class="job-main"><div class="job-title"><h3>Домклик</h3><p>Ruby on Rails developer</p></div><p class="job-description">Создал интеграцию автоплатежа и развивал сервисы в защищённой инфраструктуре: API, асинхронные процессы, внутренние gem-пакеты и production-поддержка.</p><ul class="tags"><li>RabbitMQ</li><li>JSON Schema</li><li>Grafana</li><li>Elasticsearch</li></ul><details class="job-details"><summary>Что делал</summary><ul><li>спроектировал backend-часть подключения автоплатежа</li><li>реализовал асинхронную обработку запросов и событий через Sidekiq и RabbitMQ</li><li>внедрил строгую валидацию входящих запросов через JSON Schema</li><li>настроил мониторинг и алерты в Grafana, централизованное логирование в Elasticsearch и панель статистики в ActiveAdmin</li></ul></details></div></article>
+      <article class="job"><div class="job-date">2021 — 2022</div><div class="job-main"><div class="job-title"><h3>Umbrellio</h3><p>Ruby on Rails developer</p></div><p class="job-description">Создавал генераторы моделей, интеграции с внешними сервисами и инструменты для внутренней команды.</p><ul class="tags"><li>Rails</li><li>Vue.js</li><li>Twilio</li><li>Slack</li></ul><details class="job-details"><summary>Что делал</summary><ul><li>написал генератор на Rails::Generator::Base: он создавал модели и тесты по YAML-конфигурациям и помог автоматизировать выпуск около 150 моделей</li><li>реализовал автоматический опрос балансов SIM-карт через GoIP, обработку ответов и обновление данных в БД</li><li>добавил отправку тестовых SMS через Twilio и Vonage, логирование в Slack и управление через админку на Vue.js</li><li>покрывал функциональность модульными и интеграционными тестами, делал ревью и работал с legacy</li></ul></details></div></article>
+      </div>
+    </section>
 
-            <div class="education-container container-block">
-                <h2 class="container-block-title">Образование</h2>
-                <div class="item">
-                    <h4 class="degree">ПГУПС Императора Александра I</h4>
-                    <h5 class="meta">Кафедра экономики транспорта</h5>
-                    <h5 class="meta">Управление производством</h5>
-                    <div class="time">2014 - 2018</div>
-                </div><!--//item-->
-                <div class="item">
-                    <h4 class="degree">goodprogrammer.ru</h4>
-                    <h5 class="meta">Rails Fluorite 2020</h5>
-                    <div class="time">2020 - 2021</div>
-                </div><!--//item-->
-            </div><!--//education-container-->
+    <section class="projects" id="projects" aria-labelledby="projects-title"><div class="section-grid"><p class="section-label">03 / несколько кейсов</p><h2 id="projects-title">Проекты, которыми горжусь</h2></div><div class="project-list">
+      <article class="project project-dark project-featured"><span class="project-number">01</span><h3>Интеграция автоплатежа</h3><p>Создал интеграцию автоплатежа: backend-часть подключения, API-интерфейсы, строгая валидация запросов и асинхронная обработка событий.</p><p class="project-tech">Ruby on Rails · Sidekiq · RabbitMQ · JSON Schema</p></article>
+      <article class="project"><span class="project-number">02</span><h3>База знаний</h3><p>Полностью переработал работу с папками и статьями: иерархия, гибкие права, уведомления и обработка событий через Sidekiq.</p><p class="project-tech">Rails · Trailblazer · Grape · Sidekiq</p></article>
+      <article class="project project-dark"><span class="project-number">03</span><h3>Мультиязычность LMS</h3><p>Добавил поддержку переводов для курсов, программ, тестов и SCORM-сущностей. Обновил импорт, экспорт, отчёты и уведомления.</p><p class="project-tech">Rails · PostgreSQL · API</p></article>
+      <article class="project project-dark"><span class="project-number">04</span><h3>Генерация моделей</h3><p>Автоматизировал создание моделей и тестов из YAML-конфигураций. Решение помогло выпустить около 150 моделей без ручного копипаста.</p><p class="project-tech">Ruby · Rails generator · YAML</p></article>
+      <article class="project"><span class="project-number">05</span><h3>Интеграция с GoIP и SMS-провайдерами</h3><p>Автоматизировал проверку балансов SIM-карт, отправку тестовых SMS и логирование результатов. Управление функциональностью вывел в админку.</p><p class="project-tech">GoIP · Twilio · Vonage · Slack · Vue.js</p></article>
+    </div></section>
 
-            <div class="languages-container container-block">
-                <h2 class="container-block-title">Языки</h2>
-                <ul class="list-unstyled interests-list">
-                    <li>English <span class="lang-desc">(Intermediate)</span></li>
-                    <li><span class="lang-desc">(Активно учу)</span></li>
-                </ul>
-            </div><!--//interests-->
-
-            <div class="interests-container container-block">
-                <h2 class="container-block-title">Хобби</h2>
-                <ul class="list-unstyled interests-list">
-                    <li>LEGO</li>
-                    <li>Велоспорт</li>
-                    <li>Готовить разную вкуснятину</li>
-                    <li>Террариумоводство</li>
-                    <li>Эублефары</li>
-                </ul>
-            </div><!--//interests-->
-        </div><!--//sidebar-wrapper-->
-
-        <div class="main-wrapper">
-
-            <section class="section summary-section">
-                <h2 class="section-title"><i class="fa fa-user"></i>О себе</h2>
-                <div class="summary">
-                    <p>Привет! Один раз я услышал хорошую вещь: "Найдите себе работу по душе, и вам не придется работать ни дня в своей жизни". Поэтому я решил найти то, что мне действительно нравится. Именно поэтому я тут, а вы - здесь!</p>
-                    <p>Желаемая должность - Ruby/RoR разработчик. Полная занятость.</p>
-                    <p>Имею неплохой бэкграунд в производственной сфере, поэтому прекрасно понимаю что такое грамотно отлаженные процессы. Уже многое знаю, а чего не знаю - найду или тактично спрошу у коллег.</p>
-                    <p></p>
-                </div><!--//summary-->
-            </section><!--//section-->
-
-            <section class="section experiences-section">
-                <h2 class="section-title"><i class="fa fa-briefcase"></i>Опыт работы</h2>
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Ruby/RoR developer</h3>
-                            <div class="time">Май 2023 - н.в </div>
-                        </div><!--//upper-row-->
-                        <div class="company">RocketHumans</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p> Разработка и поддержание жизнеспособности платформы RocketWork </p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Ruby/RoR developer</h3>
-                            <div class="time">Апрель 2022 - Май 2023 </div>
-                        </div><!--//upper-row-->
-                        <div class="company">ООО ДомКлик</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p> Работа в условиях "импортозамещения" гемов и жесткой политики безопасности. </p>
-                        <p> Ревью кода, разработка новых гемов, фич и иногда багов)) </p>
-
-                        <p> Видели автоплатеж по страховке в ДомКлик? Могу рассказать как это устроено под капотом) </p>
-
-                        <p> - Создание и оптимизация API-интерфейсов. </p>
-                        <p> - Реализация жесткой валидации запросов с помощью JSON schema и их асинхронная обработка через Sidekiq. </p>
-                        <p> - Интеграция с RMQ и обработка ответов от консьюмеров. </p>
-                        <p> - Настройка мониторинга и алертов в Grafana, чтобы всегда быть в курсе происходящего. </p>
-                        <p> - Разработка панели статистики в ActiveAdmin для быстрого доступа к ключевым метрикам. </p>
-                        <p> - Логирование через ElasticSearch </p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Ruby/RoR developer</h3>
-                            <div class="time">Май 2021 -  Март 2022 (11 месяцев)</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Umbrellio</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p> Автоматизация генерации кода: Создан собственный генератор (на основе Rails::Generator::Base), который автоматизировал процесс создания моделей для синхронизации событий между проектами. Генератор анализирует YAML-файл, извлекает из него атрибуты и автоматически создает соответствующую модель и спек. Это позволило быстро реализовать около 150 новых моделей, исключив риски, связанные с копипастом и человеческим фактором. </p>
-                        <p> Интеграция с GoIP: Разработал систему автоматического опроса балансов сим-карт, что полностью заменило ручное взаимодействие с админ-панелью GoIP. Реализовал фоновый процесс, который осуществляет HTTP-запросы, парсит ответы, обновляет базу данных и предоставляет пользователям актуальные данные по запросу. Расширил функционал, добавив возможность отправки тестовых SMS через Twilio и Vonage, с последующим логгированием через Slack. Вывел кнопку в админку на Vue.js </p>
-                        <p> Оптимизация и рефакторинг: Регулярное проведение код-ревью (а иногда и видео-ревью), покрытие кода модульными и интеграционными тестами. Улучшал текущие модели и добавлял новые функциональности, такие как внедрение UTM-меток в ссылки рассылок. </p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Мастер на участках основного производства</h3>
-                            <div class="time">2019 - 2020</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Свеза Санкт-Петербург</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Контроль производственного процесса в соответствии с ТИ, организация работы цеха, обеспечение выпуска качественной продукции в соответствии со сменным заданием, расстановка производственного персонала.</p>
-
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Лидер проекта</h3>
-                            <div class="time">2020 - 2020</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Свеза Санкт-Петербург</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Анализ и поиск первопричин возникновения брака. Выработка и внедрение мероприятий. Обучение сотрудников внедряемым инструментам.</p><br>
-                        <p>За время проекта мною была выявлена и устранена ошибка в технологическом процессе на одном из переделов, в результате которой производство систематически получало брак на высокомаржинальной продукции. Результат - снижение процента брака на высокомаржинальной продукции с 3,4 до 1,2 %. Снижение претензий от заказчика на ГП.</p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-                <div class="item">
-                    <div class="meta">
-                        <div class="upper-row">
-                            <h3 class="job-title">Специалист по производственной документации</h3>
-                            <div class="time">2018 - 2019</div>
-                        </div><!--//upper-row-->
-                        <div class="company">Свеза Санкт-Петербург</div>
-                    </div><!--//meta-->
-                    <div class="details">
-                        <p>Cистематизировал и автоматизировал отчеты выработки цехов. Более 4 независимых отчетов были консолидированы в автособираемый еженедельный отчёт руководителя. Сократил времязатраты на подготовку еженедельного отчета с 5-8 часов до одного часа.</p>
-                        <p>Разработал и внедрил систему (Exel), систематизирующую первичную документацию производства (бланки, чек-листы, заявления) и упрощающую доступ к наиболее важным ресурсам на сервере предприятия;</p>
-                        <p>Готовил производство к аудитам по технологии, качеству и бизнес-системы. Успешное прохождение аудитов производством с оценкой не менее 4/5;</p>
-                        <p>Активное участие в развитии 5С на производстве; участие в проектах бережливого производства и оптимизации производственных процессов; участие в пилотных проектах внедрения автономного обслуживания на производстве; участие и методологическая помощь в Кайдзен-командах; работа в sap erp; составление ТЗ, актов выполненных работ, закрытие и оплата оказанных услуг за период; разработка документов и внедрении TPM в условиях действующего производства; проведение лабораторных работах на производстве, выявление "узких мест".</p>
-                        <p>В совершенстве овладел навыками коммуникации, смог найти общий язык почти с любым человеком - от рабочего до финансового директора.</p>
-                    </div><!--//details-->
-                </div><!--//item-->
-
-            </section><!--//section-->
-
-<!--            <section class="section projects-section">-->
-<!--                <h2 class="section-title"><i class="fa fa-archive"></i>Проекты</h2>-->
-<!--                <div class="intro">-->
-<!--                    <p></p>-->
-<!--                </div>&lt;!&ndash;//intro&ndash;&gt;-->
-<!--                <div class="item">-->
-<!--                    <span class="project-title"><a href="http://neverends.site/">BBQ</a></span> - <span class="project-tagline">В данном приложении вы можете создать событие или подписаться на чужое, оставить комментарий и посмотреть подписчиков на событие, а также загрузить фото и посмотреть на карте, где будет проходить событие.-->
-<!--                </span>-->
-
-<!--                </div>&lt;!&ndash;//item&ndash;&gt;-->
-<!--                <div class="item">-->
-<!--                    <span class="project-title"><a href="https://ilyaaskme.herokuapp.com/" target="_blank">AskMe</a></span> - -->
-<!--                    <span class="project-tagline"> Приложение-клон известного сайта, в котором пользователи могут задавать вопросы и отвечать на них. </span>-->
-<!--                </div>&lt;!&ndash;//item&ndash;&gt;-->
-<!--                <div class="item">-->
-<!--                    <span class="project-title"><a href="https://employee-dir-kis.herokuapp.com/positions" target="_blank">Справочник организации</a></span> - -->
-<!--                    <span class="project-tagline"> Справочник организации с использованием pundit, rolify и axlsx_rails. </span>-->
-<!--                </div>&lt;!&ndash;//item&ndash;&gt;-->
-<!--            </section>&lt;!&ndash;//section&ndash;&gt;-->
-
-            <section class="skills-section section">
-                <h2 class="section-title"><i class="fa fa-rocket"></i>Навыки</h2>
-                <div class="skillset">
-                    <div class="item">
-                        <h3 class="level-title">Ruby</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="60%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">Ruby on Rails</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="50%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">SQL</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="70%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">Swagger</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="90%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">Active Admin</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="80%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">Sentry</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="75%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">HTML5 &amp; CSS</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="75%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-
-                    <div class="item">
-                        <h3 class="level-title">Git</h3>
-                        <div class="level-bar">
-                            <div class="level-bar-inner" data-level="80%">
-                            </div>
-                        </div><!--//level-bar-->
-                    </div><!--//item-->
-                </div>
-            </section><!--//skills-section-->
-
-        </div><!--//main-body-->
-    </div>
-
-    <!-- Javascript -->
-    <script type="text/javascript" src="assets/plugins/jquery-1.11.3.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <!-- custom js -->
-    <script type="text/javascript" src="assets/js/main.js"></script>
+    <section class="values section-grid" aria-labelledby="values-title"><p class="section-label">04 / как работаю</p><div><h2 id="values-title">Не просто пишу фичи</h2><div class="value-list"><p><span>01</span>Вникаю в контекст и задаю вопросы до того, как писать код</p><p><span>02</span>Держу в голове поддержку, тесты и дальнейшее развитие решения</p><p><span>03</span>Делаю ревью, помогаю с наймом и выстраиваю процессы в команде</p></div></div></section>
+    <footer id="contacts"><p class="section-label">05 / контакты</p><div class="footer-main"><h2>Есть задача?<br><em>Давайте обсудим</em></h2><a class="email-link" href="mailto:kockorev.ilya@gmail.com">kockorev.ilya@gmail.com <span>↗</span></a></div><div class="footer-bottom"><p>© <span id="year"></span> Илья Кокорев</p><div><a href="https://t.me/Ilyakokorev" target="_blank" rel="noreferrer">Telegram</a><a href="https://github.com/IlyaKokorev" target="_blank" rel="noreferrer">GitHub</a><a href="https://career.habr.com/iskokorev" target="_blank" rel="noreferrer">Хабр Карьера</a></div></div></footer>
+  </main>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
-

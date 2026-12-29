@@ -12,7 +12,7 @@
 <body>
   <main class="page-shell">
     <header class="hero" id="top">
-      <nav class="nav" aria-label="Основная навигация"><a class="wordmark" href="#top">IK.</a><div class="nav-links"><a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#contacts">Контакты</a></div></nav>
+      <nav class="nav" aria-label="Основная навигация"><a class="wordmark" href="#top">IK.</a><div class="nav-links"><a href="#experience">Опыт</a><a href="#projects">Кейсы</a><a href="#personal">Проекты</a><a href="#contacts">Контакты</a></div></nav>
       <div class="hero-content">
         <div class="hero-copy">
           <p class="eyebrow">Senior backend developer · Санкт-Петербург</p>
@@ -45,8 +45,61 @@
       <article class="project"><span class="project-number">05</span><h3>Интеграция с GoIP и SMS-провайдерами</h3><p>Автоматизировал проверку балансов SIM-карт, отправку тестовых SMS и логирование результатов. Управление функциональностью вывел в админку.</p><p class="project-tech">GoIP · Twilio · Vonage · Slack · Vue.js</p></article>
     </div></section>
 
-    <section class="values section-grid" aria-labelledby="values-title"><p class="section-label">04 / как работаю</p><div><h2 id="values-title">Не просто пишу фичи</h2><div class="value-list"><p><span>01</span>Вникаю в контекст и задаю вопросы до того, как писать код</p><p><span>02</span>Держу в голове поддержку, тесты и дальнейшее развитие решения</p><p><span>03</span>Делаю ревью, помогаю с наймом и выстраиваю процессы в команде</p></div></div></section>
-    <footer id="contacts"><p class="section-label">05 / контакты</p><div class="footer-main"><h2>Есть задача?<br><em>Давайте обсудим</em></h2><a class="email-link" href="mailto:kockorev.ilya@gmail.com">kockorev.ilya@gmail.com <span>↗</span></a></div><div class="footer-bottom"><p>© <span id="year"></span> Илья Кокорев</p><div><a href="https://t.me/Ilyakokorev" target="_blank" rel="noreferrer">Telegram</a><a href="https://github.com/IlyaKokorev" target="_blank" rel="noreferrer">GitHub</a><a href="https://career.habr.com/iskokorev" target="_blank" rel="noreferrer">Хабр Карьера</a></div></div></footer>
+    <section class="personal" id="personal" aria-labelledby="personal-title">
+      <div class="section-grid">
+        <p class="section-label">04 / вне работы</p>
+        <div>
+          <h2 id="personal-title">Собственные проекты</h2>
+          <p class="personal-intro">Оба проекта довёл от идеи до запуска. Продумал пользовательские сценарии, а для разработки использовал AI-агентов в OpenAI Codex.</p>
+        </div>
+      </div>
+      <div class="products">
+        <article class="product" id="sasha-fit">
+          <div class="screens">
+            <a href="assets/images/projects/sasha-home.webp"><img src="assets/images/projects/sasha-home.webp" alt="Сайт тренера и запись на первую тренировку" width="780" height="1688" loading="lazy"></a>
+            <a href="assets/images/projects/sasha-calendar.webp"><img src="assets/images/projects/sasha-calendar.webp" alt="Выбор дня и свободного времени" width="780" height="1688" loading="lazy"></a>
+            <a href="assets/images/projects/sasha-journal.webp"><img src="assets/images/projects/sasha-journal.webp" alt="Дневник тренировки с планом и результатами подхода" width="390" height="840" loading="lazy"></a>
+          </div>
+          <h3>Sasha Fit</h3>
+          <p>Сервис для персонального тренера с онлайн-записью и дневником тренировок. Клиент может записаться на сайте и перенести занятие в Telegram. Для этого объединил профили клиентов и сделал общее расписание с защитой от двойного бронирования.</p>
+          <p class="stack">Python · SQLite · JavaScript · Telegram&nbsp;Mini&nbsp;Apps</p>
+          <div class="product-links">
+            <a class="gallery-link" href="assets/images/projects/sasha-home.webp">Скриншоты <span aria-hidden="true">↗</span></a>
+            <a href="https://5.231.255.99/sasha/site/" target="_blank" rel="noreferrer">Сайт <span aria-hidden="true">↗</span></a>
+            <a href="https://t.me/sashakrifitbot" target="_blank" rel="noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="product" id="date-exe">
+          <div class="screens game-screens">
+            <a href="assets/images/projects/date-start.webp"><img src="assets/images/projects/date-start.webp" alt="Гостевой вход в игру в стиле Windows XP" width="780" height="1688" loading="lazy"></a>
+            <a href="assets/images/projects/date-field.webp"><img src="assets/images/projects/date-field.webp" alt="Поляна Bliss с телефонной будкой и счётчиком квестов" width="780" height="1688" loading="lazy"></a>
+            <a href="assets/images/projects/date-bus.webp"><img src="assets/images/projects/date-bus.webp" alt="Квест «Маршрут неизвестного назначения»" width="780" height="1688" loading="lazy"></a>
+          </div>
+          <h3>DATE.EXE</h3>
+          <p>Игра для Telegram и MAX в стиле Windows XP. Игрок выбирает персонажа и проходит квесты в любом порядке. Прогресс сохраняется между сессиями. Добавил аналитику, чтобы видеть, на каких шагах игроки чаще всего останавливаются и сколько человек доходит до финала.</p>
+          <p class="stack">Python · SQLite · JavaScript · Telegram · MAX</p>
+          <div class="product-links">
+            <a class="gallery-link" href="assets/images/projects/date-start.webp">Скриншоты <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <dialog class="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-header">
+        <strong id="viewer-title"></strong>
+        <button type="button" aria-label="Закрыть" data-close autofocus>×</button>
+      </div>
+      <img alt="">
+      <div class="viewer-controls">
+        <button type="button" aria-label="Предыдущий скриншот" data-step="-1">←</button>
+        <span aria-live="polite"></span>
+        <button type="button" aria-label="Следующий скриншот" data-step="1">→</button>
+      </div>
+    </dialog>
+
+    <section class="values section-grid" aria-labelledby="values-title"><p class="section-label">05 / как работаю</p><div><h2 id="values-title">Не просто пишу фичи</h2><div class="value-list"><p><span>01</span>Вникаю в контекст и задаю вопросы до того, как писать код</p><p><span>02</span>Держу в голове поддержку, тесты и дальнейшее развитие решения</p><p><span>03</span>Делаю ревью, помогаю с наймом и выстраиваю процессы в команде</p></div></div></section>
+    <footer id="contacts"><p class="section-label">06 / контакты</p><div class="footer-main"><h2>Есть задача?<br><em>Давайте обсудим</em></h2><a class="email-link" href="mailto:kockorev.ilya@gmail.com">kockorev.ilya@gmail.com <span>↗</span></a></div><div class="footer-bottom"><p>© <span id="year"></span> Илья Кокорев</p><div><a href="https://t.me/Ilyakokorev" target="_blank" rel="noreferrer">Telegram</a><a href="https://github.com/IlyaKokorev" target="_blank" rel="noreferrer">GitHub</a><a href="https://career.habr.com/iskokorev" target="_blank" rel="noreferrer">Хабр Карьера</a></div></div></footer>
   </main>
   <script src="assets/js/main.js"></script>
 </body>
